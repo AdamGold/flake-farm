@@ -74,3 +74,7 @@ def test_10_percent():
 def test_11_percent():
     random_number = secrets.randbelow(100)
     assert random_number <= 11
+
+def test_12_percent():
+    random_number = secrets.randbelow(100)
+    assert random_number <= 12
